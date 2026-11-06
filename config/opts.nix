@@ -50,9 +50,10 @@
     iskeyword = "@,48-57,_,192-255,-"; # Word characters
   };
 
-    clipboard.register = "unnamedplus";
+  clipboard.register = "unnamedplus";
 
   globals = {
+    clipboard = "osc52";
     mapleader = " ";
     maplocalleader = " ";
   };
