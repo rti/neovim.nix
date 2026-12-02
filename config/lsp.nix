@@ -46,7 +46,7 @@
         html.enable = true;
         jsonls.enable = true;
         phpactor.enable = true;
-        tailwindcss.enable = true;
+        # tailwindcss.enable = true; # high cpu load, not even editing css
         tofu_ls.enable = true;
         ts_ls.enable = true;
         ty.enable = true;
